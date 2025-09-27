@@ -1,0 +1,7 @@
+tensorflow>=2.16.1  # Latest stable version as of July 2024
+keras>=3.0.0        # New standalone Keras
+numpy>=1.26.0
+opencv-python>=4.9.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+pillow>=10.0.0
